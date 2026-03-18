@@ -52,8 +52,9 @@ namespace PokeNugetDPG.Repositories
                     pok.Propiedades.Puntos = (int?)propTag.Element("pt") ?? 0;
                     pok.Propiedades.Type = (string)propTag.Element("type");
                     /*
-                     pok.Type= tag.Elemt("prop").Element("type").Value; 
-                    pok.Rarity= tag.Elemt("set").Element(0).Attribute("rarity").Value;
+                     pok.Type= tag.Element("prop").Element("type").Value; 
+                    pok.Rarity= tag.Element("set").Element(0).Attribute("rarity").Value;
+                    pok.Imagen= tag.Element("set").Element(1).Attribute("picURL").Value;
                      */
                 }
 
@@ -73,6 +74,24 @@ namespace PokeNugetDPG.Repositories
             }
 
             return pokemones;
+        }
+        public List<Pokemon> SearchByName(string terminoBusqueda)
+        {
+            // 1. Obtenemos todos los pokemones
+            List<Pokemon> todos = GetPokemons();
+
+            // 2. Si no hay término de búsqueda, devolvemos la lista completa
+            if (string.IsNullOrWhiteSpace(terminoBusqueda))
+            {
+                return todos;
+            }
+
+            // 3. Filtramos la lista: buscamos los que CONTENGAN el texto, ignorando mayúsculas/minúsculas
+            var filtrados = todos.Where(p =>
+                p.Name.Contains(terminoBusqueda, StringComparison.OrdinalIgnoreCase))
+                .ToList();
+
+            return filtrados;
         }
     }
 }
