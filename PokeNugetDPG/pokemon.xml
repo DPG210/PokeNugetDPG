@@ -1,0 +1,1185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cards>
+		<card>
+			<name>Quilladin XY8-10</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Chespin</Evolves_From>
+				<Evolves_To>Chesnaught</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>90</pt>
+				<type>Pokemon Stage 1 Grass</type>
+			</prop>
+			<set rarity="Uncommon">XY8</set>
+			<set picURL="https://images.pokemontcg.io/xy8/10_hires.png">Quilladin XY8-10 [XY8-10]</set>
+			
+		</card>
+		<card>
+			<name>Light Dragonite NEO4-14</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Light Dragonair</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>100</pt>
+				<type>Pokemon Stage 2 Colorless</type>
+			</prop>
+			<set rarity="Rare Holo">NEO4</set>
+			<set picURL="https://images.pokemontcg.io/neo4/14_hires.png">Light Dragonite NEO4-14 [NEO4-14]</set>
+			
+		</card>
+		<card>
+			<name>Linoone EX2-44</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Zigzagoon</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>70</pt>
+				<type>Pokemon Stage 1 Colorless</type>
+			</prop>
+			<set rarity="Uncommon">EX2</set>
+			<set picURL="https://images.pokemontcg.io/ex2/44_hires.png">Linoone EX2-44 [EX2-44]</set>
+			
+		</card>
+		<card>
+			<name>Whiscash E4 PL2-54</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>80</pt>
+				<type>Pokemon Basic SP Fighting</type>
+			</prop>
+			<set rarity="Uncommon">PL2</set>
+			<set picURL="https://images.pokemontcg.io/pl2/54_hires.png">Whiscash E4 PL2-54 [PL2-54]</set>
+			
+		</card>
+		<card>
+			<name>Slowpoke EX10-72</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Slowbro, Slowking</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>50</pt>
+				<type>Pokemon Basic Psychic</type>
+			</prop>
+			<set rarity="Common">EX10</set>
+			<set picURL="https://images.pokemontcg.io/ex10/72_hires.png">Slowpoke EX10-72 [EX10-72]</set>
+			
+		</card>
+		<card>
+			<name>Granbull NEO1-37</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Snubbull</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>70</pt>
+				<type>Pokemon Stage 1 Colorless</type>
+			</prop>
+			<set rarity="Uncommon">NEO1</set>
+			<set picURL="https://images.pokemontcg.io/neo1/37_hires.png">Granbull NEO1-37 [NEO1-37]</set>
+			
+		</card>
+		<card>
+			<name>Seel BASE1-41</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Dewgong</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>60</pt>
+				<type>Pokemon Basic Water</type>
+			</prop>
+			<set rarity="Uncommon">BASE1</set>
+			<set picURL="https://images.pokemontcg.io/base1/41_hires.png">Seel BASE1-41 [BASE1-41]</set>
+			
+		</card>
+		<card>
+			<name>Passimian SM5-70</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>110</pt>
+				<type>Pokemon Basic Fighting</type>
+			</prop>
+			<set rarity="Common">SM5</set>
+			<set picURL="https://images.pokemontcg.io/sm5/70_hires.png">Passimian SM5-70 [SM5-70]</set>
+			
+		</card>
+		<card>
+			<name>Trapinch XY3-53</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Vibrava</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>60</pt>
+				<type>Pokemon Basic Fighting</type>
+			</prop>
+			<set rarity="Common">XY3</set>
+			<set picURL="https://images.pokemontcg.io/xy3/53_hires.png">Trapinch XY3-53 [XY3-53]</set>
+			
+		</card>
+		<card>
+			<name>Ditto EX11-35</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>60</pt>
+				<type>Pokemon Basic Colorless</type>
+			</prop>
+			<set rarity="Uncommon">EX11</set>
+			<set picURL="https://images.pokemontcg.io/ex11/35_hires.png">Ditto EX11-35 [EX11-35]</set>
+			
+		</card>
+		<card>
+			<name>Delibird EX7-21</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>70</pt>
+				<type>Pokemon Basic Water</type>
+			</prop>
+			<set rarity="Rare">EX7</set>
+			<set picURL="https://images.pokemontcg.io/ex7/21_hires.png">Delibird EX7-21 [EX7-21]</set>
+			
+		</card>
+		<card>
+			<name>Joltik BW8-50</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Galvantula</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>40</pt>
+				<type>Pokemon Basic Lightning</type>
+			</prop>
+			<set rarity="Common">BW8</set>
+			<set picURL="https://images.pokemontcg.io/bw8/50_hires.png">Joltik BW8-50 [BW8-50]</set>
+			
+		</card>
+		<card>
+			<name>Zweilous XY11-85</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Deino</Evolves_From>
+				<Evolves_To>Hydreigon</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>90</pt>
+				<type>Pokemon Stage 1 Dragon</type>
+			</prop>
+			<set rarity="Uncommon">XY11</set>
+			<set picURL="https://images.pokemontcg.io/xy11/85_hires.png">Zweilous XY11-85 [XY11-85]</set>
+			
+		</card>
+		<card>
+			<name>Pawniard SWSH1-133</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Bisharp</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>70</pt>
+				<type>Pokemon Basic Metal</type>
+			</prop>
+			<set rarity="Common">SWSH1</set>
+			<set picURL="https://images.pokemontcg.io/swsh1/133_hires.png">Pawniard SWSH1-133 [SWSH1-133]</set>
+			
+		</card>
+		<card>
+			<name>Golem ECARD1-14</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Graveler</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>100</pt>
+				<type>Pokemon Stage 2 Fighting</type>
+			</prop>
+			<set rarity="Rare Holo">ECARD1</set>
+			<set picURL="https://images.pokemontcg.io/ecard1/14_hires.png">Golem ECARD1-14 [ECARD1-14]</set>
+			
+		</card>
+		<card>
+			<name>Spinarak SWSH11-112</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Ariados</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>50</pt>
+				<type>Pokemon Basic Darkness</type>
+			</prop>
+			<set rarity="Common">SWSH11</set>
+			<set picURL="https://images.pokemontcg.io/swsh11/112_hires.png">Spinarak SWSH11-112 [SWSH11-112]</set>
+			
+		</card>
+		<card>
+			<name>Tynamo BW3-38</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Eelektrik</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>40</pt>
+				<type>Pokemon Basic Lightning</type>
+			</prop>
+			<set rarity="Common">BW3</set>
+			<set picURL="https://images.pokemontcg.io/bw3/38_hires.png">Tynamo BW3-38 [BW3-38]</set>
+			
+		</card>
+		<card>
+			<name>Ducklett BWP-BW17</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Swanna</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>60</pt>
+				<type>Pokemon Basic Water</type>
+			</prop>
+			<set rarity="Promo">BWP</set>
+			<set picURL="https://images.pokemontcg.io/bwp/BW17_hires.png">Ducklett BWP-BW17 [BWP-BW17]</set>
+			
+		</card>
+		<card>
+			<name>Eldegoss SWSH7-16</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Gossifleur</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>80</pt>
+				<type>Pokemon Stage 1 Grass</type>
+			</prop>
+			<set rarity="Rare Holo">SWSH7</set>
+			<set picURL="https://images.pokemontcg.io/swsh7/16_hires.png">Eldegoss SWSH7-16 [SWSH7-16]</set>
+			
+		</card>
+		<card>
+			<name>Seadra DP6-70</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Horsea</Evolves_From>
+				<Evolves_To>Kingdra</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>80</pt>
+				<type>Pokemon Stage 1 Water</type>
+			</prop>
+			<set rarity="Uncommon">DP6</set>
+			<set picURL="https://images.pokemontcg.io/dp6/70_hires.png">Seadra DP6-70 [DP6-70]</set>
+			
+		</card>
+		<card>
+			<name>Cherish Ball SM11-191</name>
+			<prop>
+				<colors></colors>
+				<maintype>Trainer</maintype>
+				<pt>0</pt>
+				<type>Trainer Item</type>
+			</prop>
+			<set rarity="Uncommon">SM11</set>
+			<set picURL="https://images.pokemontcg.io/sm11/191_hires.png"> Cherish Ball SM11-191 [SM11-191]</set>
+			
+		</card>
+		<card>
+			<name>Sawsbuck BW2-16</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Deerling</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>100</pt>
+				<type>Pokemon Stage 1 Grass</type>
+			</prop>
+			<set rarity="Rare">BW2</set>
+			<set picURL="https://images.pokemontcg.io/bw2/16_hires.png"> Sawsbuck BW2-16 [BW2-16]</set>
+			
+		</card>
+		<card>
+			<name>Altaria-EX XY10-83</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>M Altaria-EX</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>170</pt>
+				<type>Pokemon Basic EX Colorless</type>
+			</prop>
+			<set rarity="Rare Holo EX">XY10</set>
+			<set picURL="https://images.pokemontcg.io/xy10/83_hires.png"> Altaria-EX XY10-83 [XY10-83]</set>
+			
+		</card>
+		<card>
+			<name>Leafeon LV.X DP5-99</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Leafeon</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>110</pt>
+				<type>Pokemon Level-Up Grass</type>
+			</prop>
+			<set rarity="Rare Holo LV.X">DP5</set>
+			<set picURL="https://images.pokemontcg.io/dp5/99_hires.png"> Leafeon LV.X DP5-99 [DP5-99]</set>
+			
+		</card>
+		<card>
+			<name>Drapion V SWSH4-106</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>210</pt>
+				<type>Pokemon Basic V Darkness</type>
+			</prop>
+			<set rarity="Rare Holo V">SWSH4</set>
+			<set picURL="https://images.pokemontcg.io/swsh4/106_hires.png"> Drapion V SWSH4-106 [SWSH4-106]</set>
+			
+		</card>
+		<card>
+			<name>Rhyhorn BASE2-61</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Rhydon</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>70</pt>
+				<type>Pokemon Basic Fighting</type>
+			</prop>
+			<set rarity="Common">BASE2</set>
+			<set picURL="https://images.pokemontcg.io/base2/61_hires.png"> Rhyhorn BASE2-61 [BASE2-61]</set>
+			
+		</card>
+		<card>
+			<name>Brock&#39;s Vulpix GYM1-73</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Ninetales</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>40</pt>
+				<type>Pokemon Basic Fire</type>
+			</prop>
+			<set rarity="Common">GYM1</set>
+			<set picURL="https://images.pokemontcg.io/gym1/73_hires.png"> Brock&#39;s Vulpix GYM1-73 [GYM1-73]</set>
+			
+		</card>
+		<card>
+			<name>Uxie SM11-83</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>70</pt>
+				<type>Pokemon Basic Psychic</type>
+			</prop>
+			<set rarity="Rare Holo">SM11</set>
+			<set picURL="https://images.pokemontcg.io/sm11/83_hires.png"> Uxie SM11-83 [SM11-83]</set>
+			
+		</card>
+		<card>
+			<name>Ampharos DP3-1</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Flaaffy</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>130</pt>
+				<type>Pokemon Stage 2 Lightning</type>
+			</prop>
+			<set rarity="Rare Holo">DP3</set>
+			<set picURL="https://images.pokemontcg.io/dp3/1_hires.png"> Ampharos DP3-1 [DP3-1]</set>
+			
+		</card>
+		<card>
+			<name>Hawlucha SM6-70</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>80</pt>
+				<type>Pokemon Basic Fighting</type>
+			</prop>
+			<set rarity="Uncommon">SM6</set>
+			<set picURL="https://images.pokemontcg.io/sm6/70_hires.png"> Hawlucha SM6-70 [SM6-70]</set>
+			
+		</card>
+		<card>
+			<name>Mr. Mime ECARD2-95</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>50</pt>
+				<type>Pokemon Basic Psychic</type>
+			</prop>
+			<set rarity="Common">ECARD2</set>
+			<set picURL="https://images.pokemontcg.io/ecard2/95_hires.png"> Mr. Mime ECARD2-95 [ECARD2-95]</set>
+			
+		</card>
+		<card>
+			<name>Rain Castform EX11-26</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>70</pt>
+				<type>Pokemon Basic Water</type>
+			</prop>
+			<set rarity="Rare">EX11</set>
+			<set picURL="https://images.pokemontcg.io/ex11/26_hires.png"> Rain Castform EX11-26 [EX11-26]</set>
+			
+		</card>
+		<card>
+			<name>Yveltal-GX SM6-79</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>180</pt>
+				<type>Pokemon Basic GX Darkness</type>
+			</prop>
+			<set rarity="Rare Holo GX">SM6</set>
+			<set picURL="https://images.pokemontcg.io/sm6/79_hires.png"> Yveltal-GX SM6-79 [SM6-79]</set>
+			
+		</card>
+		<card>
+			<name>Yveltal SM11-139</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>130</pt>
+				<type>Pokemon Basic Darkness</type>
+			</prop>
+			<set rarity="Rare Holo">SM11</set>
+			<set picURL="https://images.pokemontcg.io/sm11/139_hires.png"> Yveltal SM11-139 [SM11-139]</set>
+			
+		</card>
+		<card>
+			<name>Lunatone DP4-76</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>60</pt>
+				<type>Pokemon Basic Fighting</type>
+			</prop>
+			<set rarity="Common">DP4</set>
+			<set picURL="https://images.pokemontcg.io/dp4/76_hires.png"> Lunatone DP4-76 [DP4-76]</set>
+			
+		</card>
+		<card>
+			<name>Latias Star EX8-105</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>80</pt>
+				<type>Pokemon Basic Star Colorless</type>
+			</prop>
+			<set rarity="Rare Holo Star">EX8</set>
+			<set picURL="https://images.pokemontcg.io/ex8/105_hires.png"> Latias Star EX8-105 [EX8-105]</set>
+			
+		</card>
+		<card>
+			<name>Accelgor BW10-8</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Shelmet</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>80</pt>
+				<type>Pokemon Stage 1 Grass</type>
+			</prop>
+			<set rarity="Rare">BW10</set>
+			<set picURL="https://images.pokemontcg.io/bw10/8_hires.png"> Accelgor BW10-8 [BW10-8]</set>
+			
+		</card>
+		<card>
+			<name>Wigglytuff SM4-72</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Jigglypuff</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>120</pt>
+				<type>Pokemon Stage 1 Fairy</type>
+			</prop>
+			<set rarity="Rare">SM4</set>
+			<set picURL="https://images.pokemontcg.io/sm4/72_hires.png"> Wigglytuff SM4-72 [SM4-72]</set>
+			
+		</card>
+		<card>
+			<name>Town Map BW7-136</name>
+			<prop>
+				<colors></colors>
+				<maintype>Trainer</maintype>
+				<pt>0</pt>
+				<type>Trainer   Item</type>
+			</prop>
+			<set rarity="Uncommon">BW7</set>
+			<set picURL="https://images.pokemontcg.io/bw7/136_hires.png"> Town Map BW7-136 [BW7-136]</set>
+			
+		</card>
+		<card>
+			<name>Cinccino SWSHP-SWSH009</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Minccino</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>90</pt>
+				<type>Pokemon Stage 1 Colorless</type>
+			</prop>
+			<set rarity="Promo">SWSHP</set>
+			<set picURL="https://images.pokemontcg.io/swshp/SWSH009_hires.png"> Cinccino SWSHP-SWSH009 [SWSHP-SWSH009]</set>
+			
+		</card>
+		<card>
+			<name>Azelf DP6-19</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>70</pt>
+				<type>Pokemon Basic Psychic</type>
+			</prop>
+			<set rarity="Rare">DP6</set>
+			<set picURL="https://images.pokemontcg.io/dp6/19_hires.png"> Azelf DP6-19 [DP6-19]</set>
+			
+		</card>
+		<card>
+			<name>Beartic XY3-22</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Cubchoo</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>130</pt>
+				<type>Pokemon Stage 1 Water</type>
+			</prop>
+			<set rarity="Rare">XY3</set>
+			<set picURL="https://images.pokemontcg.io/xy3/22_hires.png"> Beartic XY3-22 [XY3-22]</set>
+			
+		</card>
+		<card>
+			<name>Bulbasaur SMP-SM198</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Ivysaur</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>70</pt>
+				<type>Pokemon Basic Grass</type>
+			</prop>
+			<set rarity="Promo">SMP</set>
+			<set picURL="https://images.pokemontcg.io/smp/SM198_hires.png"> Bulbasaur SMP-SM198 [SMP-SM198]</set>
+			
+		</card>
+		<card>
+			<name>Heavy Boots XY8-141</name>
+			<prop>
+				<colors></colors>
+				<maintype>Trainer</maintype>
+				<pt>0</pt>
+				<type>Trainer   Pokemon Tool</type>
+			</prop>
+			<set rarity="Uncommon">XY8</set>
+			<set picURL="https://images.pokemontcg.io/xy8/141_hires.png"> Heavy Boots XY8-141 [XY8-141]</set>
+			
+		</card>
+		<card>
+			<name>Minccino BW2-84</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Cinccino</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>60</pt>
+				<type>Pokemon Basic Colorless</type>
+			</prop>
+			<set rarity="Common">BW2</set>
+			<set picURL="https://images.pokemontcg.io/bw2/84_hires.png"> Minccino BW2-84 [BW2-84]</set>
+			
+		</card>
+		<card>
+			<name>Grumpig SM4-42</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Spoink</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>120</pt>
+				<type>Pokemon Stage 1 Psychic</type>
+			</prop>
+			<set rarity="Uncommon">SM4</set>
+			<set picURL="https://images.pokemontcg.io/sm4/42_hires.png"> Grumpig SM4-42 [SM4-42]</set>
+			
+		</card>
+		<card>
+			<name>Blissey NEO3-2</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Chansey</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>120</pt>
+				<type>Pokemon Stage 1 Colorless</type>
+			</prop>
+			<set rarity="Rare Holo">NEO3</set>
+			<set picURL="https://images.pokemontcg.io/neo3/2_hires.png"> Blissey NEO3-2 [NEO3-2]</set>
+			
+		</card>
+		<card>
+			<name>Camerupt EX13-36</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Numel</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>90</pt>
+				<type>Pokemon Stage 1 Fire</type>
+			</prop>
+			<set rarity="Uncommon">EX13</set>
+			<set picURL="https://images.pokemontcg.io/ex13/36_hires.png"> Camerupt EX13-36 [EX13-36]</set>
+			
+		</card>
+		<card>
+			<name>Shining Tyranitar NEO4-113</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>80</pt>
+				<type>Pokemon Basic Darkness</type>
+			</prop>
+			<set rarity="Rare Shining">NEO4</set>
+			<set picURL="https://images.pokemontcg.io/neo4/113_hires.png"> Shining Tyranitar NEO4-113 [NEO4-113]</set>
+			
+		</card>
+		<card>
+			<name>Crystal Energy ECARD2-146</name>
+			<prop>
+				<colors></colors>
+				<maintype>Energy</maintype>
+				<pt>0</pt>
+				<type>Energy   Special</type>
+			</prop>
+			<set rarity="Uncommon">ECARD2</set>
+			<set picURL="https://images.pokemontcg.io/ecard2/146_hires.png"> Crystal Energy ECARD2-146 [ECARD2-146]</set>
+			
+		</card>
+		<card>
+			<name>Kingler SM10-47</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Krabby</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>130</pt>
+				<type>Pokemon Stage 1 Water</type>
+			</prop>
+			<set rarity="Rare">SM10</set>
+			<set picURL="https://images.pokemontcg.io/sm10/47_hires.png"> Kingler SM10-47 [SM10-47]</set>
+			
+		</card>
+		<card>
+			<name>Roselia HGSS2-61</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Roserade</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>60</pt>
+				<type>Pokemon Basic Grass</type>
+			</prop>
+			<set rarity="Common">HGSS2</set>
+			<set picURL="https://images.pokemontcg.io/hgss2/61_hires.png"> Roselia HGSS2-61 [HGSS2-61]</set>
+			
+		</card>
+		<card>
+			<name>Tropical Beach BWP-BW28</name>
+			<prop>
+				<colors></colors>
+				<maintype>Trainer</maintype>
+				<pt>0</pt>
+				<type>Trainer   Stadium</type>
+			</prop>
+			<set rarity="Promo">BWP</set>
+			<set picURL="https://images.pokemontcg.io/bwp/BW28_hires.png"> Tropical Beach BWP-BW28 [BWP-BW28]</set>
+			<set rarity="Promo">BWP</set>
+			<set picURL="https://images.pokemontcg.io/bwp/BW50_hires.png"> Tropical Beach BWP-BW28 [BWP-BW50]</set>
+			
+		</card>
+		<card>
+			<name>Ho-Oh EX10-27</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>80</pt>
+				<type>Pokemon Basic Fire</type>
+			</prop>
+			<set rarity="Rare">EX10</set>
+			<set picURL="https://images.pokemontcg.io/ex10/27_hires.png"> Ho-Oh EX10-27 [EX10-27]</set>
+			
+		</card>
+		<card>
+			<name>Slowbro DP4-54</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Slowpoke</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>80</pt>
+				<type>Pokemon Stage 1 Water</type>
+			</prop>
+			<set rarity="Uncommon">DP4</set>
+			<set picURL="https://images.pokemontcg.io/dp4/54_hires.png"> Slowbro DP4-54 [DP4-54]</set>
+			
+		</card>
+		<card>
+			<name>Lilligant BW7-17</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Petilil</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>80</pt>
+				<type>Pokemon Stage 1 Grass</type>
+			</prop>
+			<set rarity="Rare">BW7</set>
+			<set picURL="https://images.pokemontcg.io/bw7/17_hires.png"> Lilligant BW7-17 [BW7-17]</set>
+			
+		</card>
+		<card>
+			<name>Unown [Q] NEO4-59</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>40</pt>
+				<type>Pokemon Basic Psychic</type>
+			</prop>
+			<set rarity="Uncommon">NEO4</set>
+			<set picURL="https://images.pokemontcg.io/neo4/59_hires.png"> Unown [Q] NEO4-59 [NEO4-59]</set>
+			
+		</card>
+		<card>
+			<name>Flower Shop Lady HGSS3-74</name>
+			<prop>
+				<colors></colors>
+				<maintype>Trainer</maintype>
+				<pt>0</pt>
+				<type>Trainer   Supporter</type>
+			</prop>
+			<set rarity="Uncommon">HGSS3</set>
+			<set picURL="https://images.pokemontcg.io/hgss3/74_hires.png"> Flower Shop Lady HGSS3-74 [HGSS3-74]</set>
+			
+		</card>
+		<card>
+			<name>Gengar DP7-18</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Haunter</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>110</pt>
+				<type>Pokemon Stage 2 Psychic</type>
+			</prop>
+			<set rarity="Rare">DP7</set>
+			<set picURL="https://images.pokemontcg.io/dp7/18_hires.png"> Gengar DP7-18 [DP7-18]</set>
+			
+		</card>
+		<card>
+			<name>Dunsparce SM7-110</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>50</pt>
+				<type>Pokemon Basic Colorless</type>
+			</prop>
+			<set rarity="Uncommon">SM7</set>
+			<set picURL="https://images.pokemontcg.io/sm7/110_hires.png"> Dunsparce SM7-110 [SM7-110]</set>
+			
+		</card>
+		<card>
+			<name>Goomy SWSH8-195</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Sliggoo</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>50</pt>
+				<type>Pokemon Basic Dragon</type>
+			</prop>
+			<set rarity="Common">SWSH8</set>
+			<set picURL="https://images.pokemontcg.io/swsh8/195_hires.png"> Goomy SWSH8-195 [SWSH8-195]</set>
+			
+		</card>
+		<card>
+			<name>Reshiram &#38; Charizard-GX SMP-SM201</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>270</pt>
+				<type>Pokemon Basic TAG TEAM GX Fire</type>
+			</prop>
+			<set rarity="Promo">SMP</set>
+			<set picURL="https://images.pokemontcg.io/smp/SM201_hires.png"> Reshiram &#38; Charizard-GX SMP-SM201 [SMP-SM201]</set>
+			
+		</card>
+		<card>
+			<name>Ekans ECARD1-108</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Arbok</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>50</pt>
+				<type>Pokemon Basic Grass</type>
+			</prop>
+			<set rarity="Common">ECARD1</set>
+			<set picURL="https://images.pokemontcg.io/ecard1/108_hires.png"> Ekans ECARD1-108 [ECARD1-108]</set>
+			
+		</card>
+		<card>
+			<name>Crasher Wake SM6-104</name>
+			<prop>
+				<colors></colors>
+				<maintype>Trainer</maintype>
+				<pt>0</pt>
+				<type>Trainer   Supporter</type>
+			</prop>
+			<set rarity="Uncommon">SM6</set>
+			<set picURL="https://images.pokemontcg.io/sm6/104_hires.png"> Crasher Wake SM6-104 [SM6-104]</set>
+			<set rarity="Rare Ultra">SM6</set>
+			<set picURL="https://images.pokemontcg.io/sm6/129_hires.png"> Crasher Wake SM6-104 [SM6-129]</set>
+			
+		</card>
+		<card>
+			<name>Zekrom SM75-46</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>130</pt>
+				<type>Pokemon Basic Dragon</type>
+			</prop>
+			<set rarity="Rare Holo">SM75</set>
+			<set picURL="https://images.pokemontcg.io/sm75/46_hires.png"> Zekrom SM75-46 [SM75-46]</set>
+			
+		</card>
+		<card>
+			<name>Goodra SWSH8-197</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Sliggoo</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>160</pt>
+				<type>Pokemon Stage 2 Dragon</type>
+			</prop>
+			<set rarity="Rare">SWSH8</set>
+			<set picURL="https://images.pokemontcg.io/swsh8/197_hires.png"> Goodra SWSH8-197 [SWSH8-197]</set>
+			
+		</card>
+		<card>
+			<name>Ferroseed BW2-71</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Ferrothorn</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>50</pt>
+				<type>Pokemon Basic Metal</type>
+			</prop>
+			<set rarity="Common">BW2</set>
+			<set picURL="https://images.pokemontcg.io/bw2/71_hires.png"> Ferroseed BW2-71 [BW2-71]</set>
+			
+		</card>
+		<card>
+			<name>Lugia POP5-2</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>80</pt>
+				<type>Pokemon Basic Psychic</type>
+			</prop>
+			<set rarity="Rare">POP5</set>
+			<set picURL="https://images.pokemontcg.io/pop5/2_hires.png"> Lugia POP5-2 [POP5-2]</set>
+			
+		</card>
+		<card>
+			<name>Hitmonchan XY12-62</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>90</pt>
+				<type>Pokemon Basic Fighting</type>
+			</prop>
+			<set rarity="Rare Holo">XY12</set>
+			<set picURL="https://images.pokemontcg.io/xy12/62_hires.png"> Hitmonchan XY12-62 [XY12-62]</set>
+			
+		</card>
+		<card>
+			<name>Starmie SM4-16</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Staryu</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>90</pt>
+				<type>Pokemon Stage 1 Water</type>
+			</prop>
+			<set rarity="Rare">SM4</set>
+			<set picURL="https://images.pokemontcg.io/sm4/16_hires.png"> Starmie SM4-16 [SM4-16]</set>
+			
+		</card>
+		<card>
+			<name>Zygarde XY10-52</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>90</pt>
+				<type>Pokemon Basic Fighting</type>
+			</prop>
+			<set rarity="Uncommon">XY10</set>
+			<set picURL="https://images.pokemontcg.io/xy10/52_hires.png"> Zygarde XY10-52 [XY10-52]</set>
+			
+		</card>
+		<card>
+			<name>Altaria ex EX9-90</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Swablu</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>100</pt>
+				<type>Pokemon Stage 1 EX Colorless</type>
+			</prop>
+			<set rarity="Rare Holo EX">EX9</set>
+			<set picURL="https://images.pokemontcg.io/ex9/90_hires.png"> Altaria ex EX9-90 [EX9-90]</set>
+			
+		</card>
+		<card>
+			<name>Shelgon EX3-42</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Bagon</Evolves_From>
+				<Evolves_To>Salamence</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>70</pt>
+				<type>Pokemon Stage 1 Colorless</type>
+			</prop>
+			<set rarity="Uncommon">EX3</set>
+			<set picURL="https://images.pokemontcg.io/ex3/42_hires.png"> Shelgon EX3-42 [EX3-42]</set>
+			
+		</card>
+		<card>
+			<name>Delcatty ex EX14-91</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Skitty</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>90</pt>
+				<type>Pokemon Stage 1 EX Colorless</type>
+			</prop>
+			<set rarity="Rare Holo EX">EX14</set>
+			<set picURL="https://images.pokemontcg.io/ex14/91_hires.png"> Delcatty ex EX14-91 [EX14-91]</set>
+			
+		</card>
+		<card>
+			<name>Nosepass PL1-84</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Probopass</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>60</pt>
+				<type>Pokemon Basic Fighting</type>
+			</prop>
+			<set rarity="Common">PL1</set>
+			<set picURL="https://images.pokemontcg.io/pl1/84_hires.png"> Nosepass PL1-84 [PL1-84]</set>
+			
+		</card>
+		<card>
+			<name>Gulpin EX14-33</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Swalot</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>50</pt>
+				<type>Pokemon Basic Grass</type>
+			</prop>
+			<set rarity="Uncommon">EX14</set>
+			<set picURL="https://images.pokemontcg.io/ex14/33_hires.png"> Gulpin EX14-33 [EX14-33]</set>
+			
+		</card>
+		<card>
+			<name>Ordinary Rod SWSH1-171</name>
+			<prop>
+				<colors></colors>
+				<maintype>Trainer</maintype>
+				<pt>0</pt>
+				<type>Trainer   Item</type>
+			</prop>
+			<set rarity="Uncommon">SWSH1</set>
+			<set picURL="https://images.pokemontcg.io/swsh1/171_hires.png"> Ordinary Rod SWSH1-171 [SWSH1-171]</set>
+			
+		</card>
+		<card>
+			<name>Forretress EX3-28</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Pineco</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>80</pt>
+				<type>Pokemon Stage 1 Metal</type>
+			</prop>
+			<set rarity="Uncommon">EX3</set>
+			<set picURL="https://images.pokemontcg.io/ex3/28_hires.png"> Forretress EX3-28 [EX3-28]</set>
+			
+		</card>
+		<card>
+			<name>Piplup PL1-85</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Prinplup</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>60</pt>
+				<type>Pokemon Basic Water</type>
+			</prop>
+			<set rarity="Common">PL1</set>
+			<set picURL="https://images.pokemontcg.io/pl1/85_hires.png"> Piplup PL1-85 [PL1-85]</set>
+			
+		</card>
+		<card>
+			<name>Quagsire EX7-26</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Wooper</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>80</pt>
+				<type>Pokemon Stage 1 Water</type>
+			</prop>
+			<set rarity="Rare">EX7</set>
+			<set picURL="https://images.pokemontcg.io/ex7/26_hires.png"> Quagsire EX7-26 [EX7-26]</set>
+			
+		</card>
+		<card>
+			<name>Oranguru SM1-113</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>120</pt>
+				<type>Pokemon Basic Colorless</type>
+			</prop>
+			<set rarity="Rare Holo">SM1</set>
+			<set picURL="https://images.pokemontcg.io/sm1/113_hires.png"> Oranguru SM1-113 [SM1-113]</set>
+			
+		</card>
+		<card>
+			<name>Chimchar DP5-56</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Monferno</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>40</pt>
+				<type>Pokemon Basic Fire</type>
+			</prop>
+			<set rarity="Common">DP5</set>
+			<set picURL="https://images.pokemontcg.io/dp5/56_hires.png"> Chimchar DP5-56 [DP5-56]</set>
+			
+		</card>
+		<card>
+			<name>Burmy Sandy Cloak DP5-54</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Wormadam</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>50</pt>
+				<type>Pokemon Basic Grass</type>
+			</prop>
+			<set rarity="Common">DP5</set>
+			<set picURL="https://images.pokemontcg.io/dp5/54_hires.png"> Burmy Sandy Cloak DP5-54 [DP5-54]</set>
+			
+		</card>
+		<card>
+			<name>Slowpoke EX7-76</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Slowbro, Slowking</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>50</pt>
+				<type>Pokemon Basic Psychic</type>
+			</prop>
+			<set rarity="Common">EX7</set>
+			<set picURL="https://images.pokemontcg.io/ex7/76_hires.png"> Slowpoke EX7-76 [EX7-76]</set>
+			
+		</card>
+		<card>
+			<name>Mamoswine SWSH10-33</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Piloswine</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>180</pt>
+				<type>Pokemon Stage 2 Water</type>
+			</prop>
+			<set rarity="Rare">SWSH10</set>
+			<set picURL="https://images.pokemontcg.io/swsh10/33_hires.png"> Mamoswine SWSH10-33 [SWSH10-33]</set>
+			
+		</card>
+		<card>
+			<name>Zamazenta V SWSHP-SWSH019</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>230</pt>
+				<type>Pokemon Basic V Metal</type>
+			</prop>
+			<set rarity="Promo">SWSHP</set>
+			<set picURL="https://images.pokemontcg.io/swshp/SWSH019_hires.png"> Zamazenta V SWSHP-SWSH019 [SWSHP-SWSH019]</set>
+			
+		</card>
+		<card>
+			<name>Wurmple EX12-70</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Silcoon, Cascoon</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>50</pt>
+				<type>Pokemon Basic Grass</type>
+			</prop>
+			<set rarity="Common">EX12</set>
+			<set picURL="https://images.pokemontcg.io/ex12/70_hires.png"> Wurmple EX12-70 [EX12-70]</set>
+			
+		</card>
+		<card>
+			<name>Misty&#39;s Favor SM11-202</name>
+			<prop>
+				<colors></colors>
+				<maintype>Trainer</maintype>
+				<pt>0</pt>
+				<type>Trainer   Supporter</type>
+			</prop>
+			<set rarity="Uncommon">SM11</set>
+			<set picURL="https://images.pokemontcg.io/sm11/202_hires.png"> Misty&#39;s Favor SM11-202 [SM11-202]</set>
+			
+		</card>
+		<card>
+			<name>Bewear SWSH2-150</name>
+			<prop>
+				<colors></colors>
+				<Evolves_From>Stufful</Evolves_From>
+				<maintype>Pokemon</maintype>
+				<pt>140</pt>
+				<type>Pokemon Stage 1 Colorless</type>
+			</prop>
+			<set rarity="Uncommon">SWSH2</set>
+			<set picURL="https://images.pokemontcg.io/swsh2/150_hires.png"> Bewear SWSH2-150 [SWSH2-150]</set>
+			
+		</card>
+		<card>
+			<name>Honedge XY0-21</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Doublade</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>60</pt>
+				<type>Pokemon Basic Metal</type>
+			</prop>
+			<set rarity="">XY0</set>
+			<set picURL="https://images.pokemontcg.io/xy0/21_hires.png"> Honedge XY0-21 [XY0-21]</set>
+			
+		</card>
+		<card>
+			<name>Electrike XY5-59</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Manectric</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>60</pt>
+				<type>Pokemon Basic Lightning</type>
+			</prop>
+			<set rarity="Common">XY5</set>
+			<set picURL="https://images.pokemontcg.io/xy5/59_hires.png"> Electrike XY5-59 [XY5-59]</set>
+			
+		</card>
+		<card>
+			<name>Darkrai G PL2-3</name>
+			<prop>
+				<colors></colors>
+				<maintype>Pokemon</maintype>
+				<pt>90</pt>
+				<type>Pokemon Basic SP Darkness</type>
+			</prop>
+			<set rarity="Rare Holo">PL2</set>
+			<set picURL="https://images.pokemontcg.io/pl2/3_hires.png"> Darkrai G PL2-3 [PL2-3]</set>
+			
+		</card>
+		<card>
+			<name>Team Aqua&#39;s Carvanha EX4-25</name>
+			<prop>
+				<colors></colors>
+				<Evolves_To>Sharpedo</Evolves_To>
+				<maintype>Pokemon</maintype>
+				<pt>50</pt>
+				<type>Pokemon Basic Water</type>
+			</prop>
+			<set rarity="Uncommon">EX4</set>
+			<set picURL="https://images.pokemontcg.io/ex4/25_hires.png"> Team Aqua&#39;s Carvanha EX4-25 [EX4-25]</set>
+			
+		</card>		
+</cards>
